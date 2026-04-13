@@ -137,8 +137,12 @@ export default function ProjectsClient() {
   return (
     <div className="w-full dark:text-white font-bold flex flex-col justify-between items-center">
       <div className="md:w-11/12 md:justify-between  sm:w-full  p-7 gap-4  flex   flex-col  md:text-2xl   rounded-2xl  shadow-2xl dark:bg-gray-900  items-start justify-center mt-10">
-        <h1>All Projects</h1>
-        <p className="text-gray-500 italic">Here Are some of my projects</p>
+        <h1 className="sm:w-full sm:flex sm:justify-center sm:items-center">
+          All Projects
+        </h1>
+        <p className="text-gray-500 italic sm:w-full sm:flex sm:justify-center sm:items-center">
+          Here Are some of my projects
+        </p>
         <div className="flex flex-wrap w-full justify-center gap-10  rounded-2xl  shadow-2xl  p-5">
           <div className="w-full flex justify-center items-center gap-4">
             <button
