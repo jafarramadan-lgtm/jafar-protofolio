@@ -140,9 +140,7 @@ export default function ProjectsClient() {
         <h1 className=" w-full  flex  justify-center  items-center">
           All Projects
         </h1>
-        <p className="text-gray-500 italic  ">
-          Here Are some of my projects
-        </p>
+        <p className="text-gray-500 italic  ">Here Are some of my projects</p>
         <div className="flex flex-wrap w-full justify-center gap-10  rounded-2xl  shadow-2xl  p-5">
           <div className="w-full flex justify-center items-center gap-4">
             <button
