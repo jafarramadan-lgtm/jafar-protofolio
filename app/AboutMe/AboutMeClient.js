@@ -12,8 +12,8 @@ import BoltIcon from "@mui/icons-material/Bolt";
 export default function AboutMeClient() {
   return (
     <div className="w-full font-bold flex flex-col justify-between items-center">
-      <div className="md:w-11/12 md:justify-between  w-full  p-7 md:gap-4  flex   md:text-2xl   rounded-2xl  shadow-2xl dark:bg-gray-900  items-center justify-center mt-10">
-        <div className="flex flex-col gap-4 p-4 w-5/12 text-wrap">
+      <div className="md:w-11/12 md:justify-center   w-full  p-7 gap-4  flex   md:text-2xl   rounded-2xl  shadow-2xl dark:bg-gray-900  items-center justify-between mt-10">
+        <div className="flex flex-col gap-4  w-4/12 md:w-5/12 text-wrap">
           <h1 className="text-3xl dark:text-white text-black">About Me</h1>
           <p className="text-gray-400 text-2xl">
             I&apos;m Jafar Ramadan. a Computer Engnering student at the
@@ -25,7 +25,16 @@ export default function AboutMeClient() {
             engeneering and continue to learning projects.{" "}
           </p>
 
-          <div className="   md:justify-between  w-fit p-7 md:gap-4  flex   md:text-2xl   rounded-2xl  shadow-2xl dark:bg-gray-950 dark:text-white  items-center justify-center mt-10">
+        
+        </div>
+        <Image
+          className="rounded-2xl"
+          width={200}
+          height={150}
+          src="/1776001650570.png"
+          alt="a"
+        />
+      </div>  <div className="   md:justify-between  w-fit p-7 md:gap-4  flex   md:text-2xl  md:flex-row   rounded-2xl  shadow-2xl dark:bg-gray-950 dark:text-white  items-center justify-center mt-10">
             <p className="p-2 flex flex-col justify-center items-center">
               <BadgeIcon className="dark:text-purple-600" />
               <span>Name</span>
@@ -53,15 +62,6 @@ export default function AboutMeClient() {
               <span className="text-gray-500 p-2 text-sm"> Homs,Syria</span>
             </p>
           </div>
-        </div>
-        <Image
-          className="rounded-2xl"
-          width={300}
-          height={300}
-          src="/1776001650570.png"
-          alt="a"
-        />
-      </div>
       <div id='skill' className="md:w-11/12 md:justify-start  sm:w-full  p-7 gap-4  flex flex-col  md:text-2xl   rounded-2xl  shadow-2xl dark:bg-gray-900    mt-10">
         <h1 className=" text-3xl dark:text-white text-black ">My Skills</h1>
         <p className="text-gray-500">Technologies And Tools I work with</p>

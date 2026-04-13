@@ -45,8 +45,8 @@ export default function MyHomeClient() {
     }, 2000);
   };
   return (
-    <div className="flex flex-col justify-around items-center p-4 font-bold text-black dark:text-white">
-      <div className="flex  md:p-4  md:justify-between  ">
+    <div className="flex flex-col justify-center items-center p-3 w-full font-bold text-black dark:text-white">
+      <div className="flex  md:p-4  justify-around items-center  w-full  ">
         <div className="flex flex-col gap-4 p-4 w-5/12">
           <h1 className="p2 w-fit dark:bg-gray-800 dark:text-gray-400 bg-amber-50 rounded-2xl p-2 ">
             <CircleRoundedIcon className="text-green-500 max-w-2 max-h-2 m-2" />
@@ -77,9 +77,9 @@ export default function MyHomeClient() {
           </div>
           <Contact />
         </div>
-        <div className=" flex justify-center items-center w-5/12">
+        <div className="ml-4 flex justify-center items-center w-5/12">
           <Avatar
-            className=" border-blue-400  dark:border-purple-600 border-4"
+            className=" border-blue-400   dark:border-purple-600 border-4"
             sx={{ width: 250, height: 250, position: 40 }}
             src="/1776001650590.png"
           />
